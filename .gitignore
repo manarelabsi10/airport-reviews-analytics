@@ -2,5 +2,6 @@
 target/
 dbt_packages/
 logs/
-.env
 dbt_internal_packages/
+config.bat
+node_modules
